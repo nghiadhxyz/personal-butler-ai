@@ -1,0 +1,6 @@
+{
+  "name": "Personal Butler AI",
+  "description": "Your life. Organized intelligently. Smart personal butler system for tasks, calendar, study, finance, notes, goals, and AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
